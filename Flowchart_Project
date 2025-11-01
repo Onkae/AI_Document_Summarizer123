@@ -1,0 +1,18 @@
+ai_document_summarizer/
+│── app.py
+│── requirements.txt
+│── config.py
+│── /uploads
+│── /summaries
+│── /templates
+│   └── index.html
+│── /static
+│   ├── /css
+│   │    └── style.css
+│   └── /js
+│        └── script.js
+│── /models
+│   └── document_model.py
+│── /utils
+│   ├── file_parser.py
+│   └── summarizer.py
