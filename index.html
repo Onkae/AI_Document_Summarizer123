@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Document Summarizer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>AI Document Summarizer</h1>
+        <form id="uploadForm">
+            <input type="file" id="fileInput" name="file" />
+            <button type="submit">Upload & Summarize</button>
+        </form>
+        <h2>Summary:</h2>
+        <pre id="summaryText"></pre>
+    </div>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
